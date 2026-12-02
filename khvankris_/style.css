@@ -5,17 +5,15 @@
     font-family:"my font";
     src: url(./fonts:barlow/Barlow-LightItalic.otf);
     font-weight:500;
-    font-style: medium;
 }
 html,body{
     margin: 0;
     padding: 0;
     width: 100%;
-    min-height: 100%;
+    height: 100%;
 }
 body{
     display: flex;
-    min-height: 100vh;
     background-color: #EFF6FF;
     font-size: clamp(5px, 3vw, 15px);
     color: #2A4A5C;
@@ -27,11 +25,12 @@ body{
     background-color: white;
     display:flex;
     margin: 50px 40px;
-    min-width: 900px;
+    min-width: 1100px;
+
 }
 
 .photo-container{
-    flex: 1; 
+    flex: 0 0 55%;
     position: relative;
 }
 .photo-background{
@@ -51,10 +50,10 @@ body{
     flex:1;
     display: flex;
     flex-direction: column;
-    margin: 100px 80px;
-    justify-content: center;
+    padding: 90px 50px;
     gap: 20px;
     overflow: auto;
+    
 }
 h1,h3{
     margin: 0;
@@ -81,7 +80,7 @@ img[alt$="icon"]{
     color: white;
     font-size: 12px;
     text-decoration: none;
-    width: 250px;
+    width: 220px;
     height: 33px;
 }
 .button-icons a[href*="facebook"]{
@@ -91,27 +90,54 @@ img[alt$="icon"]{
     background-color:#0076B6;
 }
 
-/* .between{
+.between{
     display: flex;
     justify-content: center;
+    font-size: 12px;
 }
 .between::before,
 .between::after{
     content:"";
-    flex: 1;
+    display: block;
+    width: 100px;
     height: 1px;
-    background-color: black;
-} */
+    margin: 8px;
+    background: #EEEEEE;
+}
 .input-contact input{
-    width: 250px;
+    width: 220px;
     height: 35px;
     border: 1px solid #EEEEEE;
+}
+.input-contact input:focus{
+    border-left: 1px solid #3698FB;
+    outline: none;
+}
+.input-contact input::placeholder{
+    color: #AFAFAF;
+    padding-left: 5px;
 }
 p{
     color: #96A5B1;
     margin: 0 0 15px 0;
 }
-
+.input-investor label span{
+    color: #AFAFAF;
+    font-size: 12px;
+    margin: 0 3px;
+    position: relative;
+}
+.title{
+    display: none;
+    width: 250px;
+    padding: 5px;
+    color: #AFAFAF;
+    box-shadow:2px 4px 10px 0px rgba(0,0,0,0.2);
+    position: absolute;
+}
+.input-investor label span:hover+.title{
+    display: block;
+}
 .checkbox{
     margin-bottom: 20px;
     margin-top: 70px;
