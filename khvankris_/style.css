@@ -1,0 +1,129 @@
+*,*::before,*::after{
+    box-sizing: border-box;
+}
+@font-face {
+    font-family:"my font";
+    src: url(./fonts:barlow/Barlow-LightItalic.otf);
+    font-weight:500;
+    font-style: medium;
+}
+html,body{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+}
+body{
+    display: flex;
+    min-height: 100vh;
+    background-color: #EFF6FF;
+    font-size: clamp(5px, 3vw, 15px);
+    color: #2A4A5C;
+    font-family: "my font";
+}
+
+.main-container{
+    flex: 1;
+    background-color: white;
+    display:flex;
+    margin: 50px 40px;
+    min-width: 900px;
+}
+
+.photo-container{
+    flex: 1; 
+    position: relative;
+}
+.photo-background{
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+.photo-logo{
+    width: 100px;
+    height: 50px;
+    position: absolute;
+    top: 20px;
+    margin-left: 30px;
+}
+
+.form-container{
+    flex:1;
+    display: flex;
+    flex-direction: column;
+    margin: 100px 80px;
+    justify-content: center;
+    gap: 20px;
+    overflow: auto;
+}
+h1,h3{
+    margin: 0;
+    font-weight:lighter;
+    color: #7B8A92;
+    font-size: 22px;
+    font-weight: bold;
+    
+}
+.button-icons, .input-contact, .input-investor{
+    display: flex;
+    gap: 5px;
+    justify-content: space-between;
+}
+img[alt$="icon"]{
+    width: 20px;
+    margin: 2px;
+}
+.button-icons a{
+    border: 1px solid transparent;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    color: white;
+    font-size: 12px;
+    text-decoration: none;
+    width: 250px;
+    height: 33px;
+}
+.button-icons a[href*="facebook"]{
+    background-color:#255A9B ;
+}
+.button-icons a[href*="linkedin"]{
+    background-color:#0076B6;
+}
+
+/* .between{
+    display: flex;
+    justify-content: center;
+}
+.between::before,
+.between::after{
+    content:"";
+    flex: 1;
+    height: 1px;
+    background-color: black;
+} */
+.input-contact input{
+    width: 250px;
+    height: 35px;
+    border: 1px solid #EEEEEE;
+}
+p{
+    color: #96A5B1;
+    margin: 0 0 15px 0;
+}
+
+.checkbox{
+    margin-bottom: 20px;
+    margin-top: 70px;
+}
+button{
+    width: 200px;
+    height: 40px;
+    color: #FFFFFF;
+    background-color: #3698FB;
+    border: none;
+    border-radius: 3px;
+}
+
+
+

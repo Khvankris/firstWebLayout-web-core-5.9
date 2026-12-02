@@ -7,43 +7,45 @@
     <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <div>
-        <div>
-            <img src="./img/bg.jpg" alt="data list">
-            <img src="./img/logo.svg" alt="logo">
+    <div class="main-container">
+        <div class="photo-container">
+            <img class="photo-background" src="./img/bg.jpg" alt="data list">
+            <img class="photo-logo" src="./img/logo.svg" alt="logo">
         </div>
 
-        <div>
-          
+        <div class="form-container">
             <h1>Get iintoo it today</h1>
             <p>There is no charge or obligation upon registration.</p>
-            <div>
-                <button>Register with Facebook</button>
-                <button>Register with Linkedln</button>
+            <div class="button-icons">
+                <a href="https://www.facebook.com/?locale=ru_RU" target="_blank"><img src="./img/facebook.svg" alt="facebook icon">Register with Facebook</a>
+                <a href="https://www.linkedin.com/" target="_blank"><img src="./img/linkedin.svg" alt="linkedin icon"> Register with Linkedln</a>
             </div>
-            <div>OR</div>
-            <form>
-                <input type="email" required>
-                <input type="tel" required>
+            <div class="between">OR</div>
+            <form class="input-contact">
+                <input type="email" placeholder="Email" required>
+                <input type="tel" placeholder="Phone" required>
             </form>
-            <h2>What type of investor are you?</h2>
+            
+
+            
+            <h3>What type of investor are you?</h3>
             <p>Select the type of investor you are below.</p>
-            <form>
-                <div><input type="radio" id="individual" checked>
+            <form class="input-investor">
+                <div><input type="radio" id="individual" name="options" checked>
                 <label for="individual">Individual</label></div>
-                <div><input type="radio" id="business">
+                <div><input type="radio" id="business" name="options">
                 <label for="business">Business</label></div>
-                <div><input type="radio" id="ira">
+                <div><input type="radio" id="ira" name="options">
                 <label for="ira">IRA</label></div>
-                <div><input type="radio" id="trust">
+                <div><input type="radio" id="trust" name="options">
                 <label for="trust">Trust</label></div>
             </form>
-            <form>
-                <input type="checkbox">
-                <label for="agreement">I agree to the terms and receiving notifications from intoo <a href="/">View full terms</a></label>
-                <button type="submit">Create Account</button>
-            </form>
 
+            <form class="checkbox">
+                <input type="checkbox" id="agreement">
+                <label for="agreement">I agree to the terms and receiving notifications from intoo <a href="/">View full terms</a></label>
+            </form>
+            <button type="submit">Create Account</button>
         </div>
     </div>
 </body>
